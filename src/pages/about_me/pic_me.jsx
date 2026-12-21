@@ -1,5 +1,6 @@
 import alleah from '../../assets/alleah.png'
 import orangeST from '../../assets/orangeST.png'
+import introA from '../../assets/IntroA.png'
 function PicMe() {
   return (
     <div className="h-full w-full overflow-hidden relative">
@@ -16,6 +17,9 @@ function PicMe() {
             className="block h-full w-[25%] object-contain -rotate-25"
         />
       </div>
+
+
+
     </div>
   )
 }
