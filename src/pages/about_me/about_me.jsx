@@ -7,10 +7,22 @@ import paperA from '../../assets/paperA.png'
 import introA from '../../assets/IntroA.png'
 import dec from '../../assets/dec.png'
 import kinsa from '../../assets/kinsa.png'
+import eros from '../../assets/eros.png'
+import border from '../../assets/border.png'
+import stackedP from '../../assets/stackedP.png'
+import orangePC from '../../assets/orangePC.png'
+import texture from '../../assets/texture.png'
 
 function AboutMe() {
   return (
     <div className="relative bg-[#b68016] h-[80vh] w-full rounded-[10px] flex items-center">
+
+      <img
+        src={texture}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 h-full w-full object-none opacity-35 mix-blend-multiply"
+      />
       <div className="relative z-60 -ml-52">
         <img
           src={paperClip}
@@ -19,7 +31,7 @@ function AboutMe() {
         />
       </div>
 
-      <div className="relative z-10 -ml-20">
+      <div className="relative z-20 -ml-20">
         <img
           src={papers}
           alt="Paper clip"
@@ -28,9 +40,9 @@ function AboutMe() {
       </div>
       
 
-      <div className="relative z-0 ml-35 mb-125"> 
+      {/* <div className="relative z-10 ml-25 mt-125"> 
         <Bio />
-      </div>
+      </div> */}
      
 
       
@@ -45,10 +57,10 @@ function AboutMe() {
         />
       </div>
 
-      <div className="absolute left-265 top-80 z-20 w-90">
+      <div className="absolute left-156 top-74 z-10 w-150">
         <img
-          src={dec}
-          className="h-150 w-150 object-contain "
+          src={eros}
+          className="h-full w-full object-contain rotate-22"
         />
       </div>
 
@@ -60,10 +72,24 @@ function AboutMe() {
       </div>
 
 
-      <div className="absolute left-225 top-33 z-50 w-90">
+      <div className="absolute left-240 -top-20 z-50 w-75 rotate-10">
         <Njz />
       </div>
 
+
+      <div className="absolute left-212 top-95 z-0 w-120 ">
+        <img
+          src={stackedP}
+          className="h-full w-full object-contain rounded-md rotate-90" 
+        />
+      </div>
+
+      <div className="absolute left-302 top-115 z-20 w-40 ">
+        <img
+          src={orangePC}
+          className="h-full w-full object-contain rounded-md rotate-90" 
+        />
+      </div>
 
     </div>
   )
